@@ -1,3 +1,6 @@
+    Public sqlCnn As SqlConnection
+    Public sqlCmd As SqlCommand
+    Public conn As New ADODB.Connection
 
     Public Function fncConnectToDatabase(ByVal strSERVER As String, ByVal strUID As String, ByVal strPASSWORD As String, ByVal strDATABASE As String) As Boolean
         Dim strCONN As String = "Data Source=" & strSERVER & ";Initial Catalog=" & strDATABASE & ";User ID=" & strUID & ";Password=" & strPASSWORD
